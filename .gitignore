@@ -18,3 +18,5 @@ data/
 models/
 *.sqlite*
 *.db
+
+.lesson/
